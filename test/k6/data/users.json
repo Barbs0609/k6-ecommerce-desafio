@@ -1,0 +1,16 @@
+{
+  "users": [
+    {
+      "email": "admin@ecommerce.local",
+      "password": "123456",
+      "category": "Computers",
+      "searchTerm": "notebook"
+    },
+    {
+      "email": "admin@ecommerce.local",
+      "password": "123456",
+      "category": "Electronics",
+      "searchTerm": "phone"
+    }
+  ]
+}
